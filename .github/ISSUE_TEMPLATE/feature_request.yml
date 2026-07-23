@@ -1,0 +1,36 @@
+name: 💡 Feature request
+description: Suggest a new capability or improvement
+title: "[feat] "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please **search [existing requests](https://github.com/JobHakken/JobHakken-issues/issues?q=is%3Aissue+label%3Aenhancement)** first and 👍 one rather than duplicating."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: The pain point or job-to-be-done — not just the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Which part of JobHakken?
+      options:
+        - Desktop app
+        - Chrome extension (Apply Copilot)
+        - Website (jobhakken.com)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered (optional)

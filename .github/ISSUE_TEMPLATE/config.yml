@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & discussion
+    url: https://github.com/JobHakken/JobHakken-issues/discussions
+    about: For questions and open-ended ideas, use Discussions.
+  - name: 🔒 Security vulnerability
+    url: https://github.com/JobHakken/JobHakken/security/advisories/new
+    about: Report privately — never a public issue. See SECURITY.md.
+  - name: 🧩 Chrome extension support
+    url: https://chromewebstore.google.com/detail/jobhakken-%E2%80%94-apply-copilot/lochgcghpahlooibepjlmmcdjgicncil
+    about: The extension's Chrome Web Store listing.
+  - name: 🌐 JobHakken website
+    url: https://jobhakken.com
+    about: Product info and downloads.

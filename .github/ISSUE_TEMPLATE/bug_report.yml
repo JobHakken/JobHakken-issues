@@ -1,0 +1,74 @@
+name: 🐞 Bug report
+description: Something in the app or extension isn't working
+title: "[bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please **search [existing issues](https://github.com/JobHakken/JobHakken-issues/issues)** first.
+        **Never paste secrets** (API keys, passwords, tokens) or personal data — issues here are public.
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Which part of JobHakken?
+      options:
+        - Desktop app
+        - Chrome extension (Apply Copilot)
+        - Website (jobhakken.com)
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "Desktop: Settings → About. Extension: chrome://extensions → JobHakken."
+      placeholder: "e.g. 2.9.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "e.g. macOS 15.5, Windows 11"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser (if extension/website)
+      placeholder: "e.g. Chrome 141"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or logs (optional)
+      description: "Desktop logs: ~/Library/Logs/JobHakken/main.log (macOS). Redact any secrets first."
+  - type: checkboxes
+    id: confirms
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this isn't a duplicate
+          required: true
+        - label: This is NOT a security vulnerability (those go to a private advisory — see SECURITY.md)
+          required: true
+        - label: I've removed any secrets or personal data from this report
+          required: true
